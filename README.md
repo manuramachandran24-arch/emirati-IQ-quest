@@ -12,3 +12,5 @@ Controls: WASD, arrows or on-screen directional buttons. Collect all 20 coins pe
 This version uses procedural 2.5D canvas graphics, not a full 3D engine. English questions, bilingual title, no external tracking or accounts. Progress is session-only. The robotics objects provide educational descriptions, not a robot programming simulator.
 
 Updated: animated Emirati player, tap/click movement, optional simulated charity after level 1, and conditional printable Good Deed certificate. Charity tokens are separate from the 60 game points. No real money is collected.
+
+V5: After collecting 20 coins, walk to the surprise box at the front of the map. Solve the pattern before answering the three questions. Each level has its own chest style.
